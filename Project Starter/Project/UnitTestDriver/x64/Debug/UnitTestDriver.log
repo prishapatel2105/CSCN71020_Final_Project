@@ -1,0 +1,6 @@
+﻿  pch.cpp
+  UnitTestDriver.cpp
+LINK : warning LNK4075: ignoring '/INCREMENTAL' due to '/PROFILE' specification
+main.obj : warning LNK4075: ignoring '/EDITANDCONTINUE' due to '/OPT:REF' specification
+     Creating library C:\Users\prish\Downloads\Project Starter\Project\x64\Debug\UnitTestDriver.lib and object C:\Users\prish\Downloads\Project Starter\Project\x64\Debug\UnitTestDriver.exp
+  UnitTestDriver.vcxproj -> C:\Users\prish\Downloads\Project Starter\Project\x64\Debug\UnitTestDriver.dll
